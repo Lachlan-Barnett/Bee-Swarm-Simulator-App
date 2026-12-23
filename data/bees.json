@@ -1,0 +1,232 @@
+{
+  "Baby Bee": {
+    "colour": "White",
+    "rarity": "Legendary",
+    "favourite": "Strawberry"
+  },
+  "Basic Bee": {
+    "colour": "White",
+    "rarity": "Common",
+    "favourite": "Sunflower Seed"
+  },
+  "Bear Bee": {
+    "colour": "White",
+    "rarity": "Event",
+    "favourite": null
+  },
+  "Bomber Bee": {
+    "colour": "White",
+    "rarity": "Rare",
+    "favourite": "Sunflower Seed"
+  },
+  "Brave Bee": {
+    "colour": "White",
+    "rarity": "Rare",
+    "favourite": "Pineapple"
+  },
+  "Bubble Bee": {
+    "colour": "Blue",
+    "rarity": "Epic",
+    "favourite": "Blueberry"
+  },
+  "Bucko Bee": {
+    "colour": "Blue",
+    "rarity": "Epic",
+    "favourite": "Blueberry"
+  },
+  "Bumble Bee": {
+    "colour": "Blue",
+    "rarity": "Rare",
+    "favourite": "Blueberry"
+  },
+  "Buoyant Bee": {
+    "colour": "Blue",
+    "rarity": "Mythic",
+    "favourite": "Blueberry"
+  },
+  "Carpenter Bee": {
+    "colour": "White",
+    "rarity": "Legendary",
+    "favourite": "Sunflower Seed"
+  },
+  "Cobalt Bee": {
+    "colour": "Blue",
+    "rarity": "Event",
+    "favourite": null
+  },
+  "Commander Bee": {
+    "colour": "White",
+    "rarity": "Epic",
+    "favourite": "Sunflower Seed"
+  },
+  "Cool Bee": {
+    "colour": "Blue",
+    "rarity": "Rare",
+    "favourite": "Blueberry"
+  },
+  "Crimson Bee": {
+    "colour": "Red",
+    "rarity": "Event",
+    "favourite": null
+  },
+  "Demo Bee": {
+    "colour": "White",
+    "rarity": "Epic",
+    "favourite": "Sunflower Seed"
+  },
+  "Demon Bee": {
+    "colour": "Red",
+    "rarity": "Legendary",
+    "favourite": "Pineapple"
+  },
+  "Diamond Bee": {
+    "colour": "Blue",
+    "rarity": "Legendary",
+    "favourite": "Blueberry"
+  },
+  "Digital Bee": {
+    "colour": "White",
+    "rarity": "Event",
+    "favourite": null
+  },
+  "Exhausted Bee": {
+    "colour": "White",
+    "rarity": "Epic",
+    "favourite": "Pineapple"
+  },
+  "Festive Bee": {
+    "colour": "Red",
+    "rarity": "Event",
+    "favourite": null
+  },
+  "Fire Bee": {
+    "colour": "Red",
+    "rarity": "Epic",
+    "favourite": "Pineapple"
+  },
+  "Frosty Bee": {
+    "colour": "Blue",
+    "rarity": "Epic",
+    "favourite": "Blueberry"
+  },
+  "Fuzzy Bee": {
+    "colour": "White",
+    "rarity": "Mythic",
+    "favourite": "Pineapple"
+  },
+  "Gummy Bee": {
+    "colour": "White",
+    "rarity": "Event",
+    "favourite": null
+  },
+  "Hasty Bee": {
+    "colour": "White",
+    "rarity": "Rare",
+    "favourite": "Pineapple"
+  },
+  "Honey Bee": {
+    "colour": "White",
+    "rarity": "Epic",
+    "favourite": "Pineapple"
+  },
+  "Lion Bee": {
+    "colour": "White",
+    "rarity": "Legendary",
+    "favourite": "Pineapple"
+  },
+  "Looker Bee": {
+    "colour": "White",
+    "rarity": "Rare",
+    "favourite": "Sunflower Seed"
+  },
+  "Music Bee": {
+    "colour": "White",
+    "rarity": "Legendary",
+    "favourite": "Blueberry"
+  },
+  "Ninja Bee": {
+    "colour": "Blue",
+    "rarity": "Legendary",
+    "favourite": "Sunflower Seed"
+  },
+  "Photon Bee": {
+    "colour": "White",
+    "rarity": "Event",
+    "favourite": null
+  },
+  "Precise Bee": {
+    "colour": "Red",
+    "rarity": "Mythic",
+    "favourite": "Sunflower Seed"
+  },
+  "Puppy Bee": {
+    "colour": "White",
+    "rarity": "Event",
+    "favourite": null
+  },
+  "Rad Bee": {
+    "colour": "Red",
+    "rarity": "Rare",
+    "favourite": "Strawberry"
+  },
+  "Rage Bee": {
+    "colour": "Red",
+    "rarity": "Epic",
+    "favourite": "Strawberry"
+  },
+  "Rascal Bee": {
+    "colour": "Red",
+    "rarity": "Rare",
+    "favourite": "Strawberry"
+  },
+  "Riley Bee": {
+    "colour": "Red",
+    "rarity": "Epic",
+    "favourite": "Strawberry"
+  },
+  "Shocked Bee": {
+    "colour": "White",
+    "rarity": "Epic",
+    "favourite": "Pineapple"
+  },
+  "Shy Bee": {
+    "colour": "Red",
+    "rarity": "Legendary",
+    "favourite": "Strawberry"
+  },
+  "Spicy Bee": {
+    "colour": "Red",
+    "rarity": "Mythic",
+    "favourite": "Strawberry"
+  },
+  "Stubborn Bee": {
+    "colour": "White",
+    "rarity": "Rare",
+    "favourite": "Strawberry"
+  },
+  "Tabby Bee": {
+    "colour": "White",
+    "rarity": "Event",
+    "favourite": null
+  },
+  "Tadpole Bee": {
+    "colour": "Blue",
+    "rarity": "Mythic",
+    "favourite": "Blueberry"
+  },
+  "Vector Bee": {
+    "colour": "White",
+    "rarity": "Mythic",
+    "favourite": "Sunflower Seed"
+  },
+  "Vicious Bee": {
+    "colour": "Blue",
+    "rarity": "Event",
+    "favourite": null
+  },
+  "Windy Bee": {
+    "colour": "White",
+    "rarity": "Event",
+    "favourite": null
+  }
+}

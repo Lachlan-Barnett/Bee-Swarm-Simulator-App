@@ -1,0 +1,165 @@
+{
+  "Red Extract": {
+    "ingredients": {
+      "Royal Jelly": 10,
+      "Strawberry": 50
+    },
+    "craft_time_minutes": 5
+  },
+  "Blue Extract": {
+    "ingredients": {
+      "Royal Jelly": 10,
+      "Blueberry": 50
+    },
+    "craft_time_minutes": 5
+  },
+  "Enzymes": {
+    "ingredients": {
+      "Royal Jelly": 10,
+      "Pineapple": 50
+    },
+    "craft_time_minutes": 5
+  },
+  "Oil": {
+    "ingredients": {
+      "Royal Jelly": 10,
+      "Sunflower Seed": 50
+    },
+    "craft_time_minutes": 5
+  },
+  "Glue": {
+    "ingredients": {
+      "Royal Jelly": 10,
+      "Gumdrops": 50
+    },
+    "craft_time_minutes": 5
+  },
+  "Tropical Drink": {
+    "ingredients": {
+      "Coconut": 10,
+      "Enzymes": 2,
+      "Oil": 2
+    },
+    "craft_time_minutes": 5
+  },
+  "Gumdrops": {
+    "ingredients": {
+      "Pineapple": 3,
+      "Strawberry": 3,
+      "Blueberry": 3
+    },
+    "craft_time_minutes": 5
+  },
+  "Moon Charm": {
+    "ingredients": {
+      "Royal Jelly": 1,
+      "Pineapple": 5,
+      "Gumdrops": 5
+    },
+    "craft_time_minutes": 5
+  },
+  "Glitter": {
+    "ingredients": {
+      "Moon Charm": 25,
+      "Magic Bean": 1
+    },
+    "craft_time_minutes": 5
+  },
+  "Star Jelly": {
+    "ingredients": {
+      "Royal Jelly": 100,
+      "Glitter": 3
+    },
+    "craft_time_minutes": 5
+  },
+  "Purple Potion": {
+    "ingredients": {
+      "Neonberry": 3,
+      "Red Extract": 3,
+      "Blue Extract": 3,
+      "Glue": 3
+    },
+    "craft_time_minutes": 5
+  },
+  "Soft Wax": {
+    "ingredients": {
+      "Honeysuckle": 5,
+      "Oil": 1,
+      "Enzymes": 1,
+      "Royal Jelly": 10
+    },
+    "craft_time_minutes": 5
+  },
+  "Hard Wax": {
+    "ingredients": {
+      "Soft Wax": 3,
+      "Enzymes": 3,
+      "Bitterberry": 33,
+      "Royal Jelly": 33
+    },
+    "craft_time_minutes": 5
+  },
+  "Swirled Wax": {
+    "ingredients": {
+      "Hard Wax": 3,
+      "Soft Wax": 9,
+      "Purple Potion": 6,
+      "Royal Jelly": 3333
+    },
+    "craft_time_minutes": 5
+  },
+  "Caustic Wax": {
+    "ingredients": {
+      "Hard Wax": 5,
+      "Enzymes": 5,
+      "Neonberry": 25,
+      "Royal Jelly": 5252
+    },
+    "craft_time_minutes": 5
+  },
+  "Field Dice": {
+    "ingredients": {
+      "Soft Wax": 1,
+      "Whirligig": 1,
+      "Red Extract": 1,
+      "Blue Extract": 1
+    },
+    "craft_time_minutes": 5
+  },
+  "Smooth Dice": {
+    "ingredients": {
+      "Field Dice": 3,
+      "Soft Wax": 3,
+      "Whirligig": 3,
+      "Oil": 3
+    },
+    "craft_time_minutes": 5
+  },
+  "Loaded Dice": {
+    "ingredients": {
+      "Smooth Dice": 3,
+      "Hard Wax": 3,
+      "Oil": 3,
+      "Glue": 1
+    },
+    "craft_time_minutes": 5
+  },
+  "Super Smoothie": {
+    "ingredients": {
+      "Neonberry": 3,
+      "Star Jelly": 3,
+      "Purple Potion": 3,
+      "Tropical Drink": 6
+    },
+    "craft_time_minutes": 5
+  },
+  "Turpentine": {
+    "ingredients": {
+      "Super Smoothie": 10,
+      "Caustic Wax": 10,
+      "Star Jelly": 100,
+      "Honeysuckle": 1000
+    },
+    "craft_time_minutes": 5
+  }
+}

@@ -1,0 +1,20 @@
+__pycache__/
+*.pyc
+build/
+dist/
+screenshots/
+Crafting Plan.md
+data/beequip_icons/
+data/buff_icons/
+data/hivemind_settings.json
+data/bss_selection.json
+data/bss_bought.json
+data/bss_inventory.json
+data/bss_last_scan.json
+data/bee_hive.json
+data/bee_treats_owned.json
+data/amulets_owned.json
+data/hive_snapshot.json
+data/hive_changes.json
+data/honey_sessions.json
+data/beesmas_shop.json

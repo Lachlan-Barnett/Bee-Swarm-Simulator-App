@@ -1,0 +1,651 @@
+{
+  "Bubble Wand": {
+    "category": "Tools",
+    "cost": {
+      "Honey": 3500000
+    }
+  },
+  "Clippers": {
+    "category": "Tools",
+    "cost": {
+      "Honey": 2200
+    }
+  },
+  "Dark Scythe": {
+    "category": "Tools",
+    "requirement": "Needs to have 250 Gifted Riley Bee quests complete",
+    "cost": {
+      "Honey": 2500000000000,
+      "Red Extract": 1500,
+      "Stinger": 150,
+      "Hard Wax": 100,
+      "Caustic Wax": 50,
+      "Super Smoothie": 50,
+      "Invigorating Vial": 3
+    }
+  },
+  "Electro-Magnet": {
+    "category": "Tools",
+    "cost": {
+      "Honey": 300000
+    }
+  },
+  "Golden Rake": {
+    "category": "Tools",
+    "cost": {
+      "Honey": 20000000
+    }
+  },
+  "Gummyballer": {
+    "category": "Tools",
+    "cost": {
+      "Honey": 10000000000000,
+      "Glue": 1500,
+      "Gumdrops": 2000,
+      "Caustic Wax": 50,
+      "Super Smoothie": 50,
+      "Turpentine": 5,
+      "Satisfying Vial": 3
+    }
+  },
+  "Honey Dipper": {
+    "category": "Tools",
+    "cost": {
+      "Honey": 1500000
+    }
+  },
+  "Magnet": {
+    "category": "Tools",
+    "cost": {
+      "Honey": 5500
+    }
+  },
+  "Petal Wand": {
+    "category": "Tools",
+    "cost": {
+      "Honey": 1500000000,
+      "Spirit Petal": 1,
+      "Star Jelly": 10,
+      "Glitter": 25,
+      "Enzymes": 75
+    }
+  },
+  "Porcelain Dipper": {
+    "category": "Tools",
+    "cost": {
+      "Honey": 150000000
+    }
+  },
+  "Pulsar": {
+    "category": "Tools",
+    "cost": {
+      "Honey": 125000
+    }
+  },
+  "Rake": {
+    "category": "Tools",
+    "cost": {
+      "Honey": 800
+    }
+  },
+  "Scissors": {
+    "category": "Tools",
+    "cost": {
+      "Honey": 850000
+    }
+  },
+  "Scooper": {
+    "category": "Tools",
+    "cost": {}
+  },
+  "Scythe": {
+    "category": "Tools",
+    "cost": {
+      "Honey": 3500000
+    }
+  },
+  "Spark Staff": {
+    "category": "Tools",
+    "cost": {
+      "Honey": 60000000
+    }
+  },
+  "Sticker-Seeker": {
+    "category": "Tools",
+    "cost": {
+      "Honey": 7000000,
+      "Glue": 1,
+      "Oil": 1,
+      "Soft Wax": 5,
+      "Neonberry": 5,
+      "Micro-Converter": 10
+    }
+  },
+  "Super-Scooper": {
+    "category": "Tools",
+    "cost": {
+      "Honey": 40000
+    }
+  },
+  "Tide Popper": {
+    "category": "Tools",
+    "requirement": "Needs to have 250 Gifted Bucko Bee quests completed",
+    "cost": {
+      "Honey": 2500000000000,
+      "Blue Extract": 1500,
+      "Stinger": 150,
+      "Tropical Drink": 150,
+      "Swirled Wax": 75,
+      "Super Smoothie": 50,
+      "Comforting Vial": 3
+    }
+  },
+  "Vacuum": {
+    "category": "Tools",
+    "cost": {
+      "Honey": 14000
+    }
+  },
+  "Backpack": {
+    "category": "Bags",
+    "cost": {
+      "Honey": 5500
+    }
+  },
+  "Blue Port-O-Hive": {
+    "category": "Bags",
+    "cost": {
+      "Honey": 12500000,
+      "Blue Extract": 2,
+      "Soft Wax": 2
+    }
+  },
+  "Canister": {
+    "category": "Bags",
+    "cost": {
+      "Honey": 22000
+    }
+  },
+  "Coconut Canister": {
+    "category": "Bags",
+    "cost": {
+      "Honey": 25000000000,
+      "Tropical Drink": 150,
+      "Coconut": 250,
+      "Red Extract": 150,
+      "Blue Extract": 150,
+      "Refreshing Vial": 2
+    }
+  },
+  "Compressor": {
+    "category": "Bags",
+    "cost": {
+      "Honey": 160000
+    }
+  },
+  "Elite Barrel": {
+    "category": "Bags",
+    "cost": {
+      "Honey": 650000
+    }
+  },
+  "Jar": {
+    "category": "Bags",
+    "cost": {
+      "Honey": 650
+    }
+  },
+  "Mega-Jug": {
+    "category": "Bags",
+    "cost": {
+      "Honey": 50000
+    }
+  },
+  "Porcelain Port-O-Hive": {
+    "category": "Bags",
+    "cost": {
+      "Honey": 250000000,
+      "Glitter": 3,
+      "Soft Wax": 3,
+      "Moon Charm": 10
+    }
+  },
+  "Port-O-Hive": {
+    "category": "Bags",
+    "cost": {
+      "Honey": 1250000
+    }
+  },
+  "Pouch": {
+    "category": "Bags",
+    "cost": {}
+  },
+  "Red Port-O-Hive": {
+    "category": "Bags",
+    "cost": {
+      "Honey": 12500000,
+      "Red Extract": 2,
+      "Soft Wax": 2
+    }
+  },
+  "Belt Bag": {
+    "category": "Belts",
+    "cost": {
+      "Honey": 440000,
+      "Pineapple": 50,
+      "Sunflower Seed": 50,
+      "Stinger": 3
+    }
+  },
+  "Belt Pocket": {
+    "category": "Belts",
+    "cost": {
+      "Honey": 14000,
+      "Sunflower Seed": 10
+    }
+  },
+  "Coconut Belt": {
+    "category": "Belts",
+    "cost": {
+      "Honey": 7500000000000,
+      "Coconut": 500,
+      "Tropical Drink": 1500,
+      "Purple Potion": 200,
+      "Hard Wax": 200,
+      "Turpentine": 3,
+      "Refreshing Vial": 3
+    }
+  },
+  "Honeycomb Belt": {
+    "category": "Belts",
+    "cost": {
+      "Honey": 75000000,
+      "Enzymes": 50,
+      "Glue": 50,
+      "Oil": 25
+    }
+  },
+  "Mondo Belt Bag": {
+    "category": "Belts",
+    "cost": {
+      "Honey": 12400000,
+      "Soft Wax": 1,
+      "Pineapple": 150,
+      "Sunflower Seed": 150,
+      "Stinger": 10
+    }
+  },
+  "Petal Belt": {
+    "category": "Belts",
+    "cost": {
+      "Honey": 15000000000,
+      "Spirit Petal": 1,
+      "Star Jelly": 25,
+      "Glitter": 50,
+      "Glue": 100
+    }
+  },
+  "Basic Boots": {
+    "category": "Boots",
+    "cost": {
+      "Honey": 4400,
+      "Sunflower Seed": 3,
+      "Blueberry": 3
+    }
+  },
+  "Beekeeper's Boots": {
+    "category": "Boots",
+    "cost": {
+      "Honey": 15000000,
+      "Oil": 5,
+      "Red Extract": 3,
+      "Blue Extract": 3
+    }
+  },
+  "Coconut Clogs": {
+    "category": "Boots",
+    "cost": {
+      "Honey": 10000000000,
+      "Coconut": 150,
+      "Tropical Drink": 50,
+      "Glue": 100,
+      "Oil": 100,
+      "Refreshing Vial": 1
+    }
+  },
+  "Gummy Boots": {
+    "category": "Boots",
+    "cost": {
+      "Honey": 100000000000,
+      "Glue": 500,
+      "Glitter": 250,
+      "Red Extract": 250,
+      "Blue Extract": 250,
+      "Motivating Vial": 1,
+      "Satisfying Vial": 1
+    }
+  },
+  "Hiking Boots": {
+    "category": "Boots",
+    "cost": {
+      "Honey": 2200000,
+      "Strawberry": 50,
+      "Blueberry": 50
+    }
+  },
+  "Blue Guard": {
+    "category": "Guards",
+    "cost": {
+      "Honey": 1000000,
+      "Blueberry": 50,
+      "Royal Jelly": 1,
+      "Moon Charm": 3
+    }
+  },
+  "Bomber Guard": {
+    "category": "Guards",
+    "cost": {
+      "Honey": 300000,
+      "Sunflower Seed": 25
+    }
+  },
+  "Brave Guard": {
+    "category": "Guards",
+    "cost": {
+      "Honey": 300000,
+      "Stinger": 3
+    }
+  },
+  "Bucko Guard": {
+    "category": "Guards",
+    "cost": {
+      "Honey": 30000000,
+      "Blue Extract": 10,
+      "Blueberry": 100,
+      "Glue": 5,
+      "Moon Charm": 75
+    }
+  },
+  "Cobalt Guard": {
+    "category": "Guards",
+    "cost": {
+      "Honey": 200000000,
+      "Blue Extract": 100,
+      "Stinger": 100,
+      "Enzymes": 50,
+      "Glitter": 25
+    }
+  },
+  "Crimson Guard": {
+    "category": "Guards",
+    "cost": {
+      "Honey": 200000000,
+      "Red Extract": 100,
+      "Stinger": 100,
+      "Oil": 50,
+      "Glitter": 25
+    }
+  },
+  "Elite Blue Guard": {
+    "category": "Guards",
+    "cost": {
+      "Honey": 5000000,
+      "Blue Extract": 3,
+      "Blueberry": 50,
+      "Royal Jelly": 5,
+      "Moon Charm": 15
+    }
+  },
+  "Elite Red Guard": {
+    "category": "Guards",
+    "cost": {
+      "Honey": 5000000,
+      "Red Extract": 3,
+      "Strawberry": 50,
+      "Royal Jelly": 5,
+      "Stinger": 5
+    }
+  },
+  "Hasty Guard": {
+    "category": "Guards",
+    "cost": {
+      "Honey": 300000,
+      "Moon Charm": 5
+    }
+  },
+  "Looker Guard": {
+    "category": "Guards",
+    "cost": {
+      "Honey": 300000,
+      "Sunflower Seed": 25
+    }
+  },
+  "Red Guard": {
+    "category": "Guards",
+    "cost": {
+      "Honey": 750000,
+      "Strawberry": 50,
+      "Royal Jelly": 1,
+      "Stinger": 1
+    }
+  },
+  "Riley Guard": {
+    "category": "Guards",
+    "cost": {
+      "Honey": 30000000,
+      "Red Extract": 10,
+      "Strawberry": 100,
+      "Glue": 5,
+      "Stinger": 25
+    }
+  },
+  "Beekeeper's Mask": {
+    "category": "Masks & Other",
+    "cost": {
+      "Honey": 20000000,
+      "Enzymes": 5,
+      "Glue": 3,
+      "Glitter": 1
+    }
+  },
+  "Bubble Mask": {
+    "category": "Masks & Other",
+    "cost": {
+      "Honey": 100000000,
+      "Blueberry": 500,
+      "Blue Extract": 50,
+      "Oil": 25,
+      "Glitter": 15
+    }
+  },
+  "Demon Mask": {
+    "category": "Masks & Other",
+    "cost": {
+      "Honey": 5000000000,
+      "Stinger": 500,
+      "Red Extract": 250,
+      "Enzymes": 150,
+      "Glue": 100,
+      "Invigorating Vial": 1
+    }
+  },
+  "Diamond Mask": {
+    "category": "Masks & Other",
+    "cost": {
+      "Honey": 5000000000,
+      "Blue Extract": 250,
+      "Oil": 150,
+      "Glitter": 100,
+      "Diamond Egg": 5,
+      "Comforting Vial": 1
+    }
+  },
+  "Fire Mask": {
+    "category": "Masks & Other",
+    "cost": {
+      "Honey": 100000000,
+      "Strawberry": 500,
+      "Red Extract": 50,
+      "Enzymes": 25,
+      "Glue": 15
+    }
+  },
+  "Gummy Mask": {
+    "category": "Masks & Other",
+    "cost": {
+      "Honey": 5000000000,
+      "Glue": 250,
+      "Enzymes": 100,
+      "Oil": 100,
+      "Glitter": 100,
+      "Satisfying Vial": 1
+    }
+  },
+  "Helmet": {
+    "category": "Masks & Other",
+    "cost": {
+      "Honey": 30000,
+      "Pineapple": 5,
+      "Moon Charm": 1
+    }
+  },
+  "Honey Mask": {
+    "category": "Masks & Other",
+    "cost": {
+      "Honey": 100000000,
+      "Treat": 9999,
+      "Oil": 50,
+      "Enzymes": 25,
+      "Gold Egg": 5
+    }
+  },
+  "Propeller Hat": {
+    "category": "Masks & Other",
+    "cost": {
+      "Honey": 2500000,
+      "Gumdrops": 25,
+      "Pineapple": 100,
+      "Moon Charm": 5
+    }
+  },
+  "Glider": {
+    "category": "Gliders",
+    "cost": {
+      "Honey": 5000000
+    }
+  },
+  "Parachute": {
+    "category": "Gliders",
+    "cost": {
+      "Honey": 500000
+    }
+  },
+  "Blue Clay Planter": {
+    "category": "Planter",
+    "cost": {
+      "Honey": 10000000,
+      "Magic Bean": 5,
+      "Blue Extract": 15,
+      "Soft Wax": 20
+    }
+  },
+  "Candy Planter": {
+    "category": "Planter",
+    "cost": {
+      "Honey": 5000000,
+      "Magic Bean": 5,
+      "Gumdrops": 30,
+      "Jelly Beans": 3,
+      "Soft Wax": 5
+    }
+  },
+  "Heat-Treated Planter": {
+    "category": "Planter",
+    "cost": {
+      "Honey": 750000000000,
+      "Magic Bean": 75,
+      "Red Extract": 750,
+      "Hard Wax": 150,
+      "Swirled Wax": 25,
+      "Turpentine": 1
+    }
+  },
+  "Hydroponic Planter": {
+    "category": "Planter",
+    "cost": {
+      "Honey": 750000000000,
+      "Magic Bean": 75,
+      "Blue Extract": 750,
+      "Soft Wax": 500,
+      "Caustic Wax": 25,
+      "Turpentine": 1
+    }
+  },
+  "Paper Planter": {
+    "category": "Planter",
+    "cost": {
+      "Honey": 25000,
+      "Sunflower Seed": 1
+    }
+  },
+  "Pesticide Planter": {
+    "category": "Planter",
+    "cost": {
+      "Honey": 750000000,
+      "Magic Bean": 25,
+      "Neonberry": 25,
+      "Glue": 15,
+      "Caustic Wax": 3,
+      "Hard Wax": 10
+    }
+  },
+  "Petal Planter": {
+    "category": "Planter",
+    "cost": {
+      "Honey": 5000000000000,
+      "Magic Bean": 100,
+      "Glitter": 100,
+      "Soft Wax": 250,
+      "Swirled Wax": 50,
+      "Super Smoothie": 25
+    }
+  },
+  "Plastic Planter": {
+    "category": "Planter",
+    "cost": {
+      "Honey": 750000,
+      "Magic Bean": 3,
+      "Soft Wax": 1
+    }
+  },
+  "Red Clay Planter": {
+    "category": "Planter",
+    "cost": {
+      "Honey": 10000000,
+      "Magic Bean": 5,
+      "Red Extract": 15,
+      "Soft Wax": 20
+    }
+  },
+  "Tacky Planter": {
+    "category": "Planter",
+    "cost": {
+      "Honey": 50000000,
+      "Magic Bean": 10,
+      "Purple Potion": 1,
+      "Hard Wax": 5,
+      "Soft Wax": 20
+    }
+  },
+  "The Planter Of Plenty": {
+    "category": "Planter",
+    "cost": {
+      "Honey": 100000000000000,
+      "Magic Bean": 500,
+      "Super Smoothie": 100,
+      "Swirled Wax": 100,
+      "Caustic Wax": 100,
+      "Turpentine": 25
+    }
+  }
+}

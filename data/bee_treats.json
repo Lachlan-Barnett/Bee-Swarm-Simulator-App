@@ -1,0 +1,35 @@
+{
+  "note": "Bond each treat gives. A bee's favourite fruit gives double.",
+  "favourite_multiplier": 2,
+  "bond": {
+    "Treat": 10,
+    "Sunflower Seed": 25,
+    "Strawberry": 25,
+    "Pineapple": 25,
+    "Blueberry": 25,
+    "Bitterberry": 100,
+    "Moon Charm": 250,
+    "Gingerbread Bear": 250,
+    "Neonberry": 500,
+    "Aged Gingerbread Bear": 500,
+    "Atomic Treat": 1000,
+    "Star Treat": 1000
+  },
+  "plan_order": [
+    "Treat",
+    "FAVOURITE",
+    "Sunflower Seed",
+    "Strawberry",
+    "Pineapple",
+    "Blueberry",
+    "Bitterberry",
+    "Moon Charm",
+    "Gingerbread Bear",
+    "Neonberry",
+    "Aged Gingerbread Bear",
+    "Atomic Treat"
+  ],
+  "never_in_plan": [
+    "Star Treat"
+  ]
+}

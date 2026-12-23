@@ -1,0 +1,360 @@
+{
+  "note": "How the advisor rates amulet stats. 'typical' is roughly a good roll of that stat (0.1 = 10% or x1.1), used to put different stats on the same scale. Weights are how much each stat matters for that hive colour (0 = not at all). Estimates pulled from community guides; change them freely.",
+  "amulet_types": [
+    "Supreme Star Amulet",
+    "Diamond Star Amulet",
+    "Gold Star Amulet",
+    "Silver Star Amulet",
+    "Bronze Star Amulet",
+    "Star Amulet",
+    "Moon Amulet",
+    "Ant Amulet",
+    "Cog Amulet",
+    "Stick Bug Amulet",
+    "King Beetle Amulet",
+    "Shell Amulet"
+  ],
+  "stats": {
+    "Blue Pollen": {
+      "aliases": [
+        "blue pollen"
+      ],
+      "typical": 0.3
+    },
+    "Red Pollen": {
+      "aliases": [
+        "red pollen"
+      ],
+      "typical": 0.3
+    },
+    "White Pollen": {
+      "aliases": [
+        "white pollen"
+      ],
+      "typical": 0.3
+    },
+    "Bubble Pollen": {
+      "aliases": [
+        "bubble pollen"
+      ],
+      "typical": 0.3
+    },
+    "Flame Pollen": {
+      "aliases": [
+        "flame pollen"
+      ],
+      "typical": 0.3
+    },
+    "Pollen": {
+      "aliases": [
+        "pollen"
+      ],
+      "typical": 0.3
+    },
+    "Blue Field Capacity": {
+      "aliases": [
+        "blue field capacity"
+      ],
+      "typical": 0.25
+    },
+    "Capacity": {
+      "aliases": [
+        "capacity"
+      ],
+      "typical": 0.25
+    },
+    "Flat Capacity": {
+      "aliases": [],
+      "typical": 250000
+    },
+    "Convert Rate": {
+      "aliases": [
+        "convert rate",
+        "conversion rate"
+      ],
+      "typical": 0.25
+    },
+    "Instant Conversion": {
+      "aliases": [
+        "instant conversion",
+        "instant red conversion",
+        "instant blue conversion",
+        "instant white conversion"
+      ],
+      "typical": 0.05
+    },
+    "Super-Crit Chance": {
+      "aliases": [
+        "super-crit chance",
+        "super crit chance",
+        "supercrit chance"
+      ],
+      "typical": 0.02
+    },
+    "Super-Crit Power": {
+      "aliases": [
+        "super-crit power",
+        "super crit power",
+        "supercrit power"
+      ],
+      "typical": 0.25
+    },
+    "Critical Chance": {
+      "aliases": [
+        "critical chance",
+        "crit chance"
+      ],
+      "typical": 0.03
+    },
+    "Critical Power": {
+      "aliases": [
+        "critical power",
+        "crit power"
+      ],
+      "typical": 0.25
+    },
+    "Bee Ability Rate": {
+      "aliases": [
+        "bee ability rate",
+        "ability rate"
+      ],
+      "typical": 0.1
+    },
+    "Gather Amount": {
+      "aliases": [
+        "gather amount",
+        "bee gather",
+        "gather"
+      ],
+      "typical": 0.2
+    },
+    "Bee Attack": {
+      "aliases": [
+        "red bee attack",
+        "bee attack",
+        "attack"
+      ],
+      "typical": 2
+    },
+    "Honey From Tokens": {
+      "aliases": [
+        "honey from tokens"
+      ],
+      "typical": 0.1
+    },
+    "Ability Token Lifespan": {
+      "aliases": [
+        "token lifespan",
+        "lifespan"
+      ],
+      "typical": 0.1
+    },
+    "Goo": {
+      "aliases": [
+        "goo"
+      ],
+      "typical": 0.2
+    },
+    "Honey Per Pollen": {
+      "aliases": [
+        "honey per pollen"
+      ],
+      "typical": 0.1
+    },
+    "Movement Speed": {
+      "aliases": [
+        "movement speed",
+        "movespeed",
+        "walk speed"
+      ],
+      "typical": 0.05
+    },
+    "Nectar": {
+      "aliases": [
+        "nectar"
+      ],
+      "typical": 0.1
+    }
+  },
+  "passives": [
+    "Pop Star",
+    "Scorching Star",
+    "Gummy Star",
+    "Star Saw",
+    "Star Shower",
+    "Guiding Star"
+  ],
+  "colours": {
+    "Blue": {
+      "weights": {
+        "Blue Pollen": 3,
+        "Convert Rate": 2.5,
+        "Bee Ability Rate": 2,
+        "Critical Chance": 2,
+        "Pollen": 2,
+        "Capacity": 2,
+        "Flat Capacity": 1.5,
+        "Blue Field Capacity": 2,
+        "Bubble Pollen": 2,
+        "Instant Conversion": 1.5,
+        "Critical Power": 1,
+        "Super-Crit Chance": 1,
+        "Super-Crit Power": 1,
+        "Honey From Tokens": 1,
+        "Gather Amount": 1,
+        "Honey Per Pollen": 1,
+        "Nectar": 0.5,
+        "Ability Token Lifespan": 0.5,
+        "Movement Speed": 0.3,
+        "White Pollen": 0.3,
+        "Bee Attack": 0.3,
+        "Red Pollen": 0,
+        "Flame Pollen": 0,
+        "Goo": 0
+      },
+      "passives": {
+        "Pop Star": 12,
+        "Star Shower": 4,
+        "Guiding Star": 2
+      },
+      "aim": [
+        "Supreme Star Amulet with Pop Star, the passive that matters for blue (Star Shower is a fine second if you're staying blue)",
+        "On the Supreme Star Amulet: Blue Pollen, Convert Rate, Bee Ability Rate, Critical Chance and Pollen",
+        "Cog Amulet with Capacity and Blue Pollen",
+        "Moon Amulet: the guides say to roll it 10 times for its capacity bonus",
+        "King Beetle and Ant Amulets for Convert Rate"
+      ]
+    },
+    "Red": {
+      "weights": {
+        "Red Pollen": 3,
+        "Critical Chance": 2.5,
+        "Critical Power": 2,
+        "Pollen": 2,
+        "Instant Conversion": 2,
+        "Flame Pollen": 2,
+        "Bee Ability Rate": 1.5,
+        "Super-Crit Power": 1.5,
+        "Super-Crit Chance": 1.5,
+        "Bee Attack": 1.5,
+        "Convert Rate": 1.5,
+        "Capacity": 1,
+        "Flat Capacity": 0.8,
+        "Honey From Tokens": 1,
+        "Gather Amount": 1,
+        "Honey Per Pollen": 1,
+        "Nectar": 0.5,
+        "Ability Token Lifespan": 0.5,
+        "Movement Speed": 0.3,
+        "White Pollen": 0.3,
+        "Blue Pollen": 0,
+        "Bubble Pollen": 0,
+        "Blue Field Capacity": 0,
+        "Goo": 0
+      },
+      "passives": {
+        "Scorching Star": 10,
+        "Star Saw": 8,
+        "Star Shower": 2,
+        "Guiding Star": 2
+      },
+      "aim": [
+        "Supreme Star Amulet with both Scorching Star and Star Saw",
+        "On the Supreme Star Amulet: Critical Chance, Instant Conversion, Pollen and Red Pollen",
+        "Stick Bug Amulet with Red Bee Attack, Red Pollen and Bee Attack",
+        "Ant, Cog, Moon and King Beetle Amulets with combat and conversion stats"
+      ]
+    },
+    "White": {
+      "weights": {
+        "White Pollen": 3,
+        "Pollen": 2.5,
+        "Critical Chance": 2,
+        "Bee Ability Rate": 2,
+        "Honey From Tokens": 2,
+        "Goo": 2,
+        "Gather Amount": 1.5,
+        "Convert Rate": 1.5,
+        "Critical Power": 1,
+        "Capacity": 1,
+        "Flat Capacity": 0.8,
+        "Instant Conversion": 1,
+        "Super-Crit Chance": 1,
+        "Super-Crit Power": 1,
+        "Honey Per Pollen": 1,
+        "Nectar": 0.5,
+        "Ability Token Lifespan": 0.5,
+        "Movement Speed": 0.3,
+        "Bee Attack": 0.5,
+        "Blue Pollen": 0.3,
+        "Red Pollen": 0.3,
+        "Bubble Pollen": 0,
+        "Flame Pollen": 0,
+        "Blue Field Capacity": 0
+      },
+      "passives": {
+        "Gummy Star": 12,
+        "Star Saw": 6,
+        "Star Shower": 4,
+        "Guiding Star": 2
+      },
+      "aim": [
+        "Supreme Star Amulet with Gummy Star (Star Saw or Star Shower as the second passive)",
+        "On the Supreme Star Amulet: White Pollen, Pollen, Critical Chance, Bee Ability Rate and Gather Amount",
+        "Honey From Tokens wherever it rolls"
+      ]
+    },
+    "Mixed": {
+      "weights": {
+        "Pollen": 3,
+        "Capacity": 2.5,
+        "Convert Rate": 2.5,
+        "Critical Chance": 2,
+        "Bee Ability Rate": 2,
+        "Honey From Tokens": 1.5,
+        "Instant Conversion": 1.5,
+        "Gather Amount": 1.5,
+        "Flat Capacity": 1,
+        "Blue Pollen": 1.5,
+        "Red Pollen": 1.5,
+        "White Pollen": 1.5,
+        "Critical Power": 1,
+        "Super-Crit Chance": 1,
+        "Super-Crit Power": 1,
+        "Honey Per Pollen": 1,
+        "Bubble Pollen": 0.8,
+        "Flame Pollen": 0.8,
+        "Goo": 0.8,
+        "Blue Field Capacity": 0.8,
+        "Bee Attack": 0.8,
+        "Nectar": 0.5,
+        "Ability Token Lifespan": 0.5,
+        "Movement Speed": 0.3
+      },
+      "passives": {
+        "Pop Star": 3,
+        "Scorching Star": 3,
+        "Gummy Star": 3,
+        "Star Saw": 3,
+        "Star Shower": 3,
+        "Guiding Star": 3
+      },
+      "aim": [
+        "Stats that help every colour: Pollen, Capacity, Convert Rate, Critical Chance and Bee Ability Rate",
+        "No passive is essential for a mixed hive; the colour passives matter once you pick blue, red or white",
+        "Work up the Star Amulet tiers towards the Supreme Star Amulet"
+      ]
+    }
+  },
+  "general": [
+    "About 6% Critical Chance on the Supreme Star Amulet is the single biggest regular stat for any colour.",
+    "Match stats to your bottleneck: if your bag fills faster than you convert, favour Convert Rate and Capacity.",
+    "If an amulet already has three or more lines that fix your bottleneck, keep it and stop rolling."
+  ],
+  "sources": [
+    "https://www.beeswarmsimulator.wiki/gear/bee-swarm-simulator-amulets",
+    "https://beeswarmsimulator.xyz/items/bee-swarm-simulator-amulets",
+    "https://meta-bee.com/ultimate-blue-hive-meta/",
+    "https://meta-bee.com/red-hive-guide/"
+  ]
+}

@@ -1,0 +1,243 @@
+{
+  "note": "Target hive builds pulled together from community guides (see sources). Counts are [least, most]. Bees with a count of [0, 1] are optional. 'beequips' are the guides' beequip picks for particular bees, and 'mutations' the mutation stats the guides favour.",
+  "comps": {
+    "Blue": {
+      "summary": "A blue hive is built on Buoyant Bees (capacity, balloons) and Tadpole Bees (bubbles), with Music Bees for Melody and one of each bee that gives a useful gifted hive bonus. Bubbles now do most of the work filling your balloons.",
+      "bees": {
+        "Buoyant Bee": [18, 22],
+        "Tadpole Bee": [8, 12],
+        "Music Bee": [3, 4],
+        "Diamond Bee": [1, 4],
+        "Bubble Bee": [1, 1],
+        "Bucko Bee": [1, 1],
+        "Ninja Bee": [0, 1],
+        "Fuzzy Bee": [0, 1],
+        "Digital Bee": [0, 1],
+        "Basic Bee": [1, 1],
+        "Cool Bee": [1, 1],
+        "Bumble Bee": [1, 1],
+        "Looker Bee": [1, 1],
+        "Commander Bee": [1, 1],
+        "Shocked Bee": [1, 1],
+        "Tabby Bee": [1, 1],
+        "Festive Bee": [1, 1],
+        "Bear Bee": [1, 1],
+        "Gummy Bee": [1, 1],
+        "Puppy Bee": [1, 1]
+      },
+      "gift_first": [
+        "Basic Bee",
+        "Tabby Bee",
+        "Festive Bee",
+        "Bear Bee",
+        "Gummy Bee",
+        "Fuzzy Bee",
+        "Commander Bee",
+        "Looker Bee"
+      ],
+      "gear": [
+        "Supreme Star Amulet with the Pop Star passive (the one that matters for blue)",
+        "Diamond Mask, for blue capacity",
+        "Supreme Cog Amulet with capacity and blue pollen",
+        "Tide Popper as your end-game collector",
+        "Beequips: Elf Cap on Tabby and Gummy, Camphor Lip Balm on Bubble, Kazoo on Buoyant, Reindeer Antlers on Puppy"
+      ],
+      "next": [
+        "Level the whole hive towards 20 and beyond",
+        "Max your mutations, mainly Bee Ability Rate and convert amount",
+        "Wax your beequips",
+        "Boost Red Balloon Blessing (RBC) to grow your balloons",
+        "Tune the Buoyant to Tadpole ratio to your amulet stats",
+        "Once everything's in place, some players swap filler bees for more Diamond Bees"
+      ],
+      "beequips": {
+        "Tabby Bee": ["Elf Cap"],
+        "Gummy Bee": ["Elf Cap"],
+        "Bubble Bee": ["Camphor Lip Balm"],
+        "Buoyant Bee": ["Kazoo"],
+        "Puppy Bee": ["Reindeer Antlers"]
+      },
+      "mutations": ["Ability Rate", "Convert Amount"]
+    },
+    "Red": {
+      "summary": "A red hive is built on Precise Bees (precision targets) and Spicy Bees (flames that boost Precise), with Vector Bees for marks, Carpenter Bees for honey marks and one of each useful hive bonus bee. Red is harder to start than blue.",
+      "bees": {
+        "Precise Bee": [10, 12],
+        "Spicy Bee": [10, 12],
+        "Vector Bee": [3, 7],
+        "Music Bee": [1, 4],
+        "Carpenter Bee": [2, 3],
+        "Riley Bee": [1, 2],
+        "Tadpole Bee": [0, 2],
+        "Buoyant Bee": [0, 1],
+        "Brave Bee": [1, 1],
+        "Hasty Bee": [1, 1],
+        "Commander Bee": [1, 1],
+        "Shy Bee": [1, 1],
+        "Basic Bee": [0, 1],
+        "Rad Bee": [0, 1],
+        "Tabby Bee": [1, 1],
+        "Crimson Bee": [1, 1],
+        "Digital Bee": [1, 1],
+        "Photon Bee": [1, 1],
+        "Bear Bee": [1, 1],
+        "Festive Bee": [1, 1],
+        "Puppy Bee": [1, 1]
+      },
+      "gift_first": [
+        "Tabby Bee",
+        "Crimson Bee",
+        "Digital Bee",
+        "Spicy Bee",
+        "Precise Bee",
+        "Vector Bee"
+      ],
+      "gear": [
+        "Supreme Star Amulet with Scorching Star and Star Saw",
+        "Demon Mask, for red conversion",
+        "Dark Scythe, which the guides treat as a must before going red",
+        "Stick Bug Amulet with red bee attack and red pollen",
+        "Beequips: Camphor Lip Balm, Sweatband with red gather amount, Paper Angel on your Shy Bee, Kazoo and Toy Drum"
+      ],
+      "next": [
+        "Gift Spicy Bees, then Precise, then Vector (gifted Spicy Bees make much hotter flames)",
+        "Get a fully gifted Digital Bee and your hive to level 20 or higher",
+        "Level the whole hive towards 20 and beyond",
+        "Max your mutations and wax your beequips",
+        "Work towards the red and white drives for Glitched boosts"
+      ],
+      "beequips": {
+        "Shy Bee": ["Paper Angel"],
+        "Crimson Bee": ["Camphor Lip Balm"]
+      },
+      "mutations": []
+    },
+    "White": {
+      "summary": "A white hive is built on Vector Bees (marks and Triangulate) with Fuzzy Bees raising flower tiers, Gummy Bee for goo and Gummy Star, and one of each useful hive bonus bee. It's an end-game hive: the guides say not to switch until you have a Supreme Star Amulet with Gummy Star.",
+      "bees": {
+        "Vector Bee": [14, 22],
+        "Fuzzy Bee": [3, 6],
+        "Carpenter Bee": [2, 3],
+        "Music Bee": [3, 4],
+        "Gummy Bee": [1, 1],
+        "Tabby Bee": [1, 1],
+        "Photon Bee": [1, 1],
+        "Basic Bee": [1, 1],
+        "Brave Bee": [1, 1],
+        "Hasty Bee": [1, 1],
+        "Looker Bee": [1, 1],
+        "Stubborn Bee": [1, 1],
+        "Commander Bee": [1, 1],
+        "Honey Bee": [1, 1],
+        "Digital Bee": [0, 1],
+        "Bear Bee": [0, 1],
+        "Festive Bee": [0, 1],
+        "Puppy Bee": [0, 1],
+        "Windy Bee": [0, 1]
+      },
+      "gift_first": [
+        "Gummy Bee",
+        "Basic Bee",
+        "Tabby Bee",
+        "Photon Bee",
+        "Vector Bee",
+        "Fuzzy Bee",
+        "Carpenter Bee"
+      ],
+      "gear": [
+        "Supreme Star Amulet with Gummy Star (Star Shower or Star Saw as the second passive)",
+        "Gummy Mask (250 Glue, 100 Enzymes, 100 Glitter)",
+        "Gummy Boots (500 Glue, 250 Glitter, 250 Extracts)",
+        "Gummyballer (1,500 Glue, 100 Super Smoothies, 500 Caustic Wax) as the long-term goal",
+        "Save 5 to 10 trillion honey, 500+ Glue and 250+ Enzymes before switching"
+      ],
+      "next": [
+        "Get your average bee level to 15 or higher",
+        "Gift your Vector Bees",
+        "Plan boosts: stack nectars, field winds and field boosts for short, huge honey runs"
+      ],
+      "beequips": {},
+      "mutations": []
+    },
+    "Mixed": {
+      "summary": "A mixed hive has one of each bee, ideally gifted, so you get every gifted hive bonus and can gather well in red, blue and white fields alike. The guides skip Rascal Bee and use the spare slots for extra Tadpoles (frogs), Precise Bees (super-crits) or Buoyants (Balloon Blessing). Event bees are optional since they're hard to get. Mixed is the guides' pick for the early and mid game; around 45 bees and a Supreme Star Amulet, they suggest choosing blue, red or white.",
+      "bees": {
+        "Baby Bee": [1, 1],
+        "Basic Bee": [1, 1],
+        "Bomber Bee": [1, 1],
+        "Brave Bee": [1, 1],
+        "Bubble Bee": [1, 1],
+        "Bucko Bee": [1, 1],
+        "Bumble Bee": [1, 1],
+        "Buoyant Bee": [1, 3],
+        "Carpenter Bee": [1, 1],
+        "Commander Bee": [1, 1],
+        "Cool Bee": [1, 1],
+        "Demo Bee": [1, 1],
+        "Demon Bee": [1, 1],
+        "Diamond Bee": [1, 1],
+        "Exhausted Bee": [1, 1],
+        "Fire Bee": [1, 1],
+        "Frosty Bee": [1, 1],
+        "Fuzzy Bee": [1, 1],
+        "Hasty Bee": [1, 1],
+        "Honey Bee": [1, 1],
+        "Lion Bee": [1, 1],
+        "Looker Bee": [1, 1],
+        "Music Bee": [1, 1],
+        "Ninja Bee": [1, 1],
+        "Precise Bee": [1, 3],
+        "Rad Bee": [1, 1],
+        "Rage Bee": [1, 1],
+        "Riley Bee": [1, 1],
+        "Shocked Bee": [1, 1],
+        "Shy Bee": [1, 1],
+        "Spicy Bee": [1, 1],
+        "Stubborn Bee": [1, 1],
+        "Tadpole Bee": [1, 3],
+        "Vector Bee": [1, 1],
+        "Bear Bee": [0, 1],
+        "Cobalt Bee": [0, 1],
+        "Crimson Bee": [0, 1],
+        "Digital Bee": [0, 1],
+        "Festive Bee": [0, 1],
+        "Gummy Bee": [0, 1],
+        "Photon Bee": [0, 1],
+        "Puppy Bee": [0, 1],
+        "Tabby Bee": [0, 1],
+        "Vicious Bee": [0, 1],
+        "Windy Bee": [0, 1]
+      },
+      "gift_first": [
+        "Basic Bee",
+        "Tabby Bee",
+        "Commander Bee",
+        "Looker Bee",
+        "Festive Bee",
+        "Bear Bee",
+        "Gummy Bee",
+        "Photon Bee"
+      ],
+      "gear": [
+        "Gear that boosts every colour (Pollen, Capacity, Convert Rate) rather than one",
+        "Work up the Star Amulet tiers towards the Supreme Star Amulet",
+        "The Supreme Star Amulet needs 40 different gifted bee types, which a mixed hive gets you closest to"
+      ],
+      "next": [
+        "Gift every bee type you have; each one adds its hive bonus",
+        "Reach 40 gifted types and unlock the Supreme Star Amulet",
+        "Then pick blue, red or white and start moving towards that build"
+      ],
+      "beequips": {},
+      "mutations": []
+    }
+  },
+  "sources": [
+    "https://meta-bee.com/ultimate-blue-hive-meta/",
+    "https://meta-bee.com/red-hive-guide/",
+    "https://www.bee-swarm-simulator.wiki/hives/bee-swarm-simulator-blue-hive",
+    "https://www.bee-swarm-simulator.wiki/hives/bee-swarm-simulator-red-hive",
+    "https://www.bee-swarm-simulator.wiki/hives/bee-swarm-simulator-white-hive",
+    "https://bee-swarm-simulator.fandom.com/wiki/User_blog:XXTotallyProBeeSwarmPlayerXx/The_Best_Mixed_Hive_Possible"
+  ]
+}

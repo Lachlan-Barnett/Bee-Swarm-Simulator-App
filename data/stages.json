@@ -1,0 +1,85 @@
+{
+  "note": "How the advisor works out a player's stage. build_priority and gear_priority cap how high the colour build advice and the gear, next steps and amulet advice can rank at that stage. Stages are checked in order; the first one whose limits the hive is under is the stage. 'bees' and 'average' are upper limits: a hive under either one is at this stage. End game is reached by having all 50 bees at average level 17 or more, or owning a Supreme Star Amulet.",
+  "stages": [
+    {
+      "name": "Brand new",
+      "build_priority": "Low",
+      "gear_priority": "Low",
+      "bees": 10,
+      "average": 3,
+      "focus": [
+        "Collect pollen in the starting fields and turn it into honey at your hive.",
+        "Get your first 10 bees: hatch the eggs quests give you and buy Basic Eggs as soon as you can.",
+        "Do Black Bear's quests first; they're made for new players and pay out treats and eggs.",
+        "Upgrade your collector and backpack at the shops whenever you can afford the next one."
+      ],
+      "builds": "Hive colours, gifting and amulets can all wait. Right now every new bee and every new level is a big jump."
+    },
+    {
+      "name": "Starting out",
+      "build_priority": "Low",
+      "gear_priority": "Low",
+      "bees": 25,
+      "average": 6,
+      "focus": [
+        "More bees is the biggest boost right now. Buy new hive slots with honey and hatch eggs into them.",
+        "Level your bees with Treats and fruit. Every level adds to every bee's gathering.",
+        "Work through the bear quests; they hand out treats, eggs and honey.",
+        "Spend honey on a better collector and backpack before anything fancy."
+      ],
+      "builds": "Hive colour builds are an end-game target. Don't reroll bees to chase one yet; any bee in a slot beats an empty one."
+    },
+    {
+      "name": "Early game",
+      "build_priority": "Low",
+      "gear_priority": "Low",
+      "bees": 35,
+      "average": 10,
+      "focus": [
+        "Keep adding bees towards 35.",
+        "Level your bees towards 10.",
+        "Keep doing quests for treats, eggs and Royal Jelly.",
+        "Start noticing whether your hive leans blue or red, but don't reroll good bees just for colour yet."
+      ],
+      "builds": "The colour builds are shown as a long-term goal. For now, more bees and higher levels matter more than the exact mix."
+    },
+    {
+      "name": "Mid game",
+      "build_priority": "Medium",
+      "gear_priority": "Low",
+      "bees": 45,
+      "average": 14,
+      "focus": [
+        "Push towards a full 50-bee hive.",
+        "Pick your hive colour and start swapping off-colour bees as you get replacements.",
+        "Start gifting bees with Star Treats and Star Jelly; the Supreme Star Amulet needs 40 different gifted bee types.",
+        "Level your bees towards 14 or 15.",
+        "Work up the Star Amulet tiers."
+      ]
+    },
+    {
+      "name": "Late game",
+      "build_priority": "High",
+      "gear_priority": "High",
+      "bees": 50,
+      "average": 17,
+      "focus": [
+        "Finish your colour's build.",
+        "Gift more bee types, towards 40 for the Supreme Star Amulet.",
+        "Level your bees towards 17 and beyond.",
+        "Collect the gear for your colour."
+      ]
+    },
+    {
+      "name": "End game",
+      "build_priority": "High",
+      "gear_priority": "High",
+      "focus": [
+        "Fine-tune your colour's build.",
+        "Roll your Supreme Star Amulet for the right passive and stats.",
+        "Wax your beequips and max your mutations.",
+        "Keep levelling towards 20 and beyond."
+      ]
+    }
+  ]
+}
