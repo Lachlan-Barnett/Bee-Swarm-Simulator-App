@@ -16,7 +16,7 @@ Scanning photographs the Roblox window and reads it with the built-in Windows te
 
 ## Run from source
 
-Download the repo (Code → Download ZIP) and everything is in the `Hivemind` folder. Needs Windows and Python 3.
+Download the repo (Code → Download ZIP) and everything is in the `Hivemind` folder. Needs Windows and Python 3. All the `winrt` packages must be the same version, so use 3.2.1 for each (the version it's tested with).
 
 ```
 pip install pillow pyautogui pyinstaller winrt-Windows.Media.Ocr winrt-Windows.Graphics.Imaging winrt-Windows.Storage.Streams winrt-Windows.Foundation winrt-Windows.Foundation.Collections winrt-Windows.Globalization
@@ -31,4 +31,4 @@ cd Hivemind
 python build.py
 ```
 
-This makes `Hivemind/dist/Hivemind/Hivemind.exe`. Your own saves (settings, inventory, hive, honey sessions) stay in `Hivemind/data` and are kept when you rebuild.
+This makes `Hivemind.exe` in the main folder. Its saves (settings, inventory, hive, honey sessions) stay in `Hivemind/dist/Hivemind` and are kept when you rebuild.

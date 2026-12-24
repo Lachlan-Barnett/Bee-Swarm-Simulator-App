@@ -56,11 +56,12 @@ def build():
     ])
     target = DIST / NAME
     target.mkdir(parents=True, exist_ok=True)
-    install_exe(fresh / f"{NAME}.exe", target / f"{NAME}.exe")
+    exe = HERE.parent / f"{NAME}.exe"
+    install_exe(fresh / f"{NAME}.exe", exe)
     copy_package_files(HERE / "data", target / "data")
     copy_package_files(HERE / "templates", target / "templates")
     (target / "screenshots").mkdir(exist_ok=True)
-    print(f"\nBuilt {target / (NAME + '.exe')} (your scans, runs, settings and learned pictures kept)\n")
+    print(f"\nBuilt {exe} (your scans, runs, settings and learned pictures kept)\n")
 
 
 if __name__ == "__main__":
