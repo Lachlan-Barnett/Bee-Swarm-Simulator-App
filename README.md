@@ -1,5 +1,7 @@
 # Hivemind: Bee Swarm Simulator tools
 
+(Need to update this program since a new bee swarm update is out)
+
 An all-in-one Windows app for the Roblox game Bee Swarm Simulator. A sidebar switches between five pages:
 
 | Page | What it does |
